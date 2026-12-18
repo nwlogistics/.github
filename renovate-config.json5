@@ -1,0 +1,11 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  description: "Org Renovate preset: weekly Saturday 10:00 Central updates, immediate security fixes",
+  extends: ["config:recommended"],
+  timezone: "America/Chicago",
+  schedule: ["* 10 * * SAT"],
+  prConcurrentLimit: 5,
+  rangeStrategy: "update-lockfile",
+  lockFileMaintenance: { enabled: true },
+  vulnerabilityAlerts: { labels: ["security"] },
+}
